@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F4EAD9"/>
+  <ellipse cx="200" cy="316" rx="92" ry="20" fill="#E3D2B9"/>
+  <!-- Gelas -->
+  <path d="M132 105h136l-18 198c-2 12-12 20-24 20h-52c-12 0-22-8-24-20L132 105z" fill="#FFFDF9" fill-opacity="0.7" stroke="#D9CCB9" stroke-width="4"/>
+  <!-- Teh Manis -->
+  <path d="M140 148h120l-14 150c-1 9-9 16-18 16h-56c-9 0-17-7-18-16L140 148z" fill="#C46A21"/>
+  <path d="M144 195h112l-10 103c-1 9-9 16-18 16h-56c-9 0-17-7-18-16L144 195z" fill="#A65214"/>
+  <!-- Es Batu -->
+  <rect x="155" y="138" width="38" height="36" rx="8" transform="rotate(-12 155 138)" fill="#FFF7EC" fill-opacity="0.78"/>
+  <rect x="204" y="146" width="38" height="36" rx="8" transform="rotate(14 204 146)" fill="#FFF7EC" fill-opacity="0.72"/>
+  <rect x="178" y="182" width="36" height="34" rx="8" transform="rotate(-6 178 182)" fill="#FFF7EC" fill-opacity="0.55"/>
+  <!-- Lemon & Daun Mint -->
+  <circle cx="242" cy="128" r="24" fill="#F5B82E"/>
+  <circle cx="242" cy="128" r="18" fill="#FDE181"/>
+  <ellipse cx="176" cy="112" rx="18" ry="10" transform="rotate(-25 176 112)" fill="#4D8A3B"/>
+  <!-- Sedotan -->
+  <path d="M214 68l-28 190" stroke="#1B4D3E" stroke-width="9" stroke-linecap="round"/>
+</svg>

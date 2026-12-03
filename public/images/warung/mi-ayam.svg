@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F4EAD9"/>
+  <circle cx="200" cy="205" r="140" fill="#E9DAC3"/>
+  <circle cx="200" cy="200" r="132" fill="#FAF6EE" stroke="#DFCEB4" stroke-width="5"/>
+  <circle cx="200" cy="200" r="110" fill="#F7E5B7"/>
+  <!-- Mie -->
+  <path d="M125 185c25-22 55 18 85-6s55-18 70 6" stroke="#E0A63A" stroke-width="10" stroke-linecap="round"/>
+  <path d="M118 212c28-18 58 20 88-4s56-16 74 8" stroke="#D6982C" stroke-width="10" stroke-linecap="round"/>
+  <path d="M130 238c26-16 52 16 80-4s48-14 64 8" stroke="#E0A63A" stroke-width="10" stroke-linecap="round"/>
+  <!-- Sawi Hijau -->
+  <ellipse cx="145" cy="148" rx="30" ry="18" transform="rotate(-25 145 148)" fill="#4D8A3B"/>
+  <ellipse cx="165" cy="138" rx="26" ry="15" transform="rotate(10 165 138)" fill="#62A34C"/>
+  <!-- Ayam Jamur Kecap -->
+  <circle cx="236" cy="162" r="36" fill="#8C481E"/>
+  <circle cx="222" cy="152" r="12" fill="#A65B2B"/>
+  <circle cx="248" cy="168" r="11" fill="#703613"/>
+  <!-- Pangsit Goreng -->
+  <polygon points="240,225 288,242 252,278" fill="#F1C36D" stroke="#D9A348" stroke-width="3"/>
+  <circle cx="195" cy="200" r="5" fill="#4D8A3B"/>
+  <circle cx="212" cy="215" r="5" fill="#4D8A3B"/>
+</svg>

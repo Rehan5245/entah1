@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F4EAD9"/>
+  <circle cx="200" cy="205" r="145" fill="#EDE0CC"/>
+  <circle cx="200" cy="200" r="138" fill="#FAF6EE" stroke="#E2D3BC" stroke-width="4"/>
+  <circle cx="200" cy="200" r="118" fill="#F5EFE3"/>
+  <!-- Kerupuk -->
+  <ellipse cx="130" cy="128" rx="30" ry="22" transform="rotate(-20 130 128)" fill="#F9E9C8" stroke="#E4C996" stroke-width="2"/>
+  <ellipse cx="165" cy="112" rx="28" ry="20" transform="rotate(10 165 112)" fill="#FBF0D6" stroke="#E4C996" stroke-width="2"/>
+  <!-- Timun & Tomat -->
+  <circle cx="272" cy="145" r="24" fill="#6BA353"/>
+  <circle cx="272" cy="145" r="18" fill="#CBE3B3"/>
+  <circle cx="290" cy="182" r="22" fill="#D94E34"/>
+  <circle cx="290" cy="182" r="15" fill="#EC7A62"/>
+  <!-- Nasi Goreng -->
+  <circle cx="195" cy="220" r="82" fill="#B56A2B"/>
+  <circle cx="170" cy="205" r="55" fill="#C47835"/>
+  <circle cx="220" cy="230" r="52" fill="#A95E22"/>
+  <circle cx="155" cy="245" r="8" fill="#4C7D36"/>
+  <circle cx="215" cy="260" r="7" fill="#4C7D36"/>
+  <circle cx="245" cy="215" r="7" fill="#D94E34"/>
+  <circle cx="175" cy="268" r="6" fill="#E8A94D"/>
+  <circle cx="138" cy="205" r="7" fill="#4C7D36"/>
+  <!-- Telur Ceplok -->
+  <path d="M168 148c25-12 58-6 72 14 14 20 8 50-14 62-22 12-56 6-72-12-16-18-11-52 14-64z" fill="#FFFDF7" stroke="#E8DEC8" stroke-width="3"/>
+  <circle cx="204" cy="176" r="25" fill="#F59E0B"/>
+  <circle cx="197" cy="169" r="7" fill="#FCD34D"/>
+</svg>

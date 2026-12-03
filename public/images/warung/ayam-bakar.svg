@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F4EAD9"/>
+  <circle cx="200" cy="205" r="145" fill="#EDE0CC"/>
+  <circle cx="200" cy="200" r="138" fill="#FAF6EE" stroke="#E2D3BC" stroke-width="4"/>
+  <circle cx="200" cy="200" r="118" fill="#F5EFE3"/>
+  <!-- Nasi Putih -->
+  <circle cx="205" cy="148" r="46" fill="#FFFFFF" stroke="#ECE6DA" stroke-width="3"/>
+  <circle cx="205" cy="142" r="10" fill="#B46927" opacity="0.6"/>
+  <!-- Timun & Kemangi -->
+  <circle cx="268" cy="145" r="20" fill="#6BA353"/>
+  <circle cx="268" cy="145" r="14" fill="#CBE3B3"/>
+  <ellipse cx="282" cy="182" rx="18" ry="10" transform="rotate(-30 282 182)" fill="#4B8337"/>
+  <ellipse cx="265" cy="195" rx="16" ry="9" transform="rotate(20 265 195)" fill="#599443"/>
+  <!-- Sambal -->
+  <circle cx="264" cy="240" r="28" fill="#DFCBB0"/>
+  <circle cx="264" cy="240" r="21" fill="#C93722"/>
+  <circle cx="258" cy="235" r="5" fill="#E9644A"/>
+  <!-- Ayam Bakar Kecap -->
+  <path d="M116 205c12-28 52-38 82-18 28 18 38 56 16 78-20 20-58 18-82 0-24-18-28-36-16-60z" fill="#7C3414"/>
+  <path d="M130 212c10-18 38-24 58-10 18 12 24 38 10 52-14 14-42 12-58 0-16-12-18-26-10-42z" fill="#9A451E"/>
+  <path d="M140 205l40 30M152 195l38 28" stroke="#4D1E08" stroke-width="5" stroke-linecap="round"/>
+</svg>
